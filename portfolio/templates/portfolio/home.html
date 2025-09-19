@@ -3,6 +3,7 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
+        <link rel = "shortcut icon" type = "x-icon" href="{% static 'portfolio/images/samson.jpg' %}" />
     <title>Samson Kataga – Software Developer</title>
     <link rel="stylesheet" href="{% static 'portfolio/css/style.css' %}">
 </head>
@@ -12,14 +13,183 @@
 <h3><span class="typewriter subtitle">Software Developer | System Analyst | Tech Enthusiast</span></h3>
 
 
-        <!-- About Section -->
+        <style>
+/* Base styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f8f9fa;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* About section styles */
+.about-section {
+    padding: 80px 5%;
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+}
+
+.about-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+    background: white;
+    border-radius: 20px;
+    padding: 50px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+}
+
+.about-text h2 {
+    font-size: 2.5rem;
+    margin-bottom: 25px;
+    color: #2c3e50;
+    position: relative;
+    padding-bottom: 15px;
+}
+
+.about-text h2::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 60px;
+    height: 4px;
+    background: linear-gradient(to right, #3498db, #2ecc71);
+    border-radius: 2px;
+}
+
+.about-text p {
+    font-size: 1.1rem;
+    margin-bottom: 20px;
+    color: #555;
+    line-height: 1.8;
+}
+
+.about-image {
+    position: relative;
+    overflow: hidden;
+    border-radius: 15px;
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+}
+
+.about-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+    transition: transform 0.5s ease;
+}
+
+.about-image:hover img {
+    transform: scale(1.03);
+}
+
+.about-image::before {
+    content: '';
+    position: absolute;
+    top: -10px;
+    left: -10px;
+    right: -10px;
+    bottom: -10px;
+    border: 2px solid rgba(52, 152, 219, 0.3);
+    border-radius: 20px;
+    z-index: -1;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.about-image:hover::before {
+    opacity: 1;
+}
+
+/* Decorative elements */
+.about-content::before {
+    content: '';
+    position: absolute;
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    background: linear-gradient(45deg, rgba(52, 152, 219, 0.1), rgba(46, 204, 113, 0.1));
+    top: -50px;
+    left: -50px;
+    z-index: -1;
+}
+
+.about-content::after {
+    content: '';
+    position: absolute;
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    background: linear-gradient(45deg, rgba(46, 204, 113, 0.1), rgba(52, 152, 219, 0.1));
+    bottom: -40px;
+    right: -40px;
+    z-index: -1;
+}
+
+/* Responsive design */
+@media (max-width: 992px) {
+    .about-content {
+        grid-template-columns: 1fr;
+        gap: 40px;
+        text-align: center;
+    }
+    
+    .about-text h2::after {
+        left: 50%;
+        transform: translateX(-50%);
+    }
+}
+
+@media (max-width: 576px) {
+    .about-section {
+        padding: 60px 20px;
+    }
+    
+    .about-content {
+        padding: 30px;
+    }
+    
+    .about-text h2 {
+        font-size: 2rem;
+    }
+}
+
+/* Animation */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.about-content {
+    animation: fadeIn 0.8s ease-out;
+}
+</style>
+
+<!-- About Section -->
 <section class="about-section">
     <div class="about-content">
         <div class="about-text">
             <h2>About Me</h2>
             <p>
                 Samson Kataga is a passionate and professional software developer from Tanzania who provides premium web and mobile solutions. 
-                With strong technical expertise and a people-focused approach, Samson ensures reliable digital services tailored to meet individual and business needs.
+                With strong technical expertise and a people-focused approach, I will ensures reliable digital services tailored to meet individual and business needs.
             </p>
             <p>
                 I am committed to delivering scalable, impactful, and efficient solutions for today's digital challenges.
@@ -31,21 +201,282 @@
     </div>
 </section>
 
+<style>
+.what-i-do {
+    padding: 60px 20px;
+    background: linear-gradient(135deg, #f5f7fa 0%, #e4e8f0 100%);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.what-i-do h2 {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 40px;
+    color: #2c3e50;
+    position: relative;
+}
+
+.what-i-do h2:after {
+    content: '';
+    display: block;
+    width: 80px;
+    height: 4px;
+    background: linear-gradient(to right, #3498db, #2ecc71);
+    margin: 15px auto 0;
+    border-radius: 2px;
+}
+
+.cards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.card-item {
+    background: white;
+    padding: 30px 25px;
+    border-radius: 12px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08);
+    text-align: center;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.card-item:before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 5px;
+    height: 0;
+    background: linear-gradient(to bottom, #3498db, #2ecc71);
+    transition: height 0.5s ease;
+}
+
+.card-item:hover:before {
+    height: 100%;
+}
+
+.card-item:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.12);
+}
+
+.card-item i {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    display: block;
+    background: linear-gradient(to right, #3498db, #2ecc71);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.card-item:nth-child(1) i { background: linear-gradient(to right, #3498db, #2980b9); }
+.card-item:nth-child(2) i { background: linear-gradient(to right, #9b59b6, #8e44ad); }
+.card-item:nth-child(3) i { background: linear-gradient(to right, #e74c3c, #c0392b); }
+.card-item:nth-child(4) i { background: linear-gradient(to right, #f39c12, #d35400); }
+.card-item:nth-child(5) i { background: linear-gradient(to right, #2ecc71, #27ae60); }
+.card-item:nth-child(6) i { background: linear-gradient(to right, #1abc9c, #16a085); }
+.card-item:nth-child(7) i { background: linear-gradient(to right, #34495e, #2c3e50); }
+
+.card-item:nth-child(1):hover { background-color: rgba(52, 152, 219, 0.05); }
+.card-item:nth-child(2):hover { background-color: rgba(155, 89, 182, 0.05); }
+.card-item:nth-child(3):hover { background-color: rgba(231, 76, 60, 0.05); }
+.card-item:nth-child(4):hover { background-color: rgba(243, 156, 18, 0.05); }
+.card-item:nth-child(5):hover { background-color: rgba(46, 204, 113, 0.05); }
+.card-item:nth-child(6):hover { background-color: rgba(26, 188, 156, 0.05); }
+.card-item:nth-child(7):hover { background-color: rgba(52, 73, 94, 0.05); }
+
+.card-item br {
+    margin-bottom: 10px;
+    display: block;
+    content: "";
+}
+
+.card-item small {
+    display: block;
+    margin-top: 12px;
+    color: #7f8c8d;
+    font-size: 0.85rem;
+}
+
+.card-item:hover small {
+    color: #2c3e50;
+}
+
+@media (max-width: 768px) {
+    .cards-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .what-i-do h2 {
+        font-size: 2rem;
+    }
+}
+</style>
+
 <!-- What I Do Section -->
 <section class="what-i-do">
     <h2>What I Do</h2>
     <div class="cards-grid">
-        <div class="card-item">💻 Web Development<br><small>(Django, HTML, CSS, JS)</small></div>
-        <div class="card-item">📱 Mobile App Development<br><small>(Flutter)</small></div>
-        <div class="card-item">⚙️ ERP Customization<br><small>(ERPNext, Odoo)</small></div>
-        <div class="card-item">🔍 Systems Analysis<br><small>Optimization & Planning</small></div>
-        <div class="card-item">🔗 API Integration<br><small>Backend Connectivity</small></div>
-        <div class="card-item">🛠 ICT Support<br><small>Infrastructure Management</small></div>
+        <div class="card-item">
+            <i class="fas fa-code"></i>
+            Web Development<br>
+            <small>Python-Django, HTML, CSS, JavaScript, React Native, </small>
+        </div>
+        <div class="card-item">
+            <i class="fas fa-mobile-alt"></i>
+            Mobile App Development<br>
+            <small>Flutter, iOS & Android</small>
+        </div>
+        <div class="card-item">
+            <i class="fas fa-cogs"></i>
+            ERP Customization<br>
+            <small>ERPNext, Odoo, Business Systems</small>
+        </div>
+        <div class="card-item">
+            <i class="fas fa-chart-line"></i>
+            Systems Analysis<br>
+            <small>Optimization & Planning, Agile Methodology</small>
+        </div>
+        <div class="card-item">
+            <i class="fas fa-plug"></i>
+            API Integration<br>
+            <small>Backend Connectivity & Services</small>
+        </div>
+        <div class="card-item">
+            <i class="fas fa-paint-brush"></i>
+            Graphics Design<br>
+            <small>UI/UX, Branding, Visual Design</small>
+        </div>
+        <div class="card-item">
+            <i class="fas fa-server"></i>
+            ICT Support<br>
+            <small>Infrastructure Management</small>
+        </div>
     </div>
 </section>
 
 
    
+<style>
+/* Technologies Section Styles */
+.technologies-section {
+    padding: 60px 5%;
+    background: whitesmoke;
+    position: relative;
+    overflow: hidden;
+}
+
+.technologies-section h2 {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 40px;
+    color: #2c3e50;
+    position: relative;
+}
+
+.technologies-section h2::after {
+    content: '';
+    position: absolute;
+    bottom: -12px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 70px;
+    height: 4px;
+    background: linear-gradient(to right, #3498db, #2ecc71);
+    border-radius: 2px;
+}
+
+.tech-ticker-wrapper {
+    margin: 30px 0;
+    overflow: hidden;
+    position: relative;
+}
+
+.tech-ticker {
+    display: flex;
+    width: calc(160px * 24); /* 12 tech cards × 2 for seamless loop */
+    animation: tech-ticker-scroll 25s linear infinite;
+}
+
+.tech-card {
+    width: 150px;
+    margin: 0 12px;
+    background: white;
+    border-radius: 10px;
+    padding: 18px 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    transition: all 0.3s ease;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 80px;
+    font-weight: 600;
+    color: #2c3e50;
+    border: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.tech-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+    color: #3498db;
+}
+
+/* Ticker animation */
+@keyframes tech-ticker-scroll {
+    0% {
+        transform: translateX(0);
+    }
+    100% {
+        transform: translateX(calc(-160px * 12)); /* Move by the width of 12 tech cards */
+    }
+}
+
+/* Pause animation on hover */
+.tech-ticker-wrapper:hover .tech-ticker {
+    animation-play-state: paused;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .technologies-section {
+        padding: 50px 20px;
+    }
+    
+    .technologies-section h2 {
+        font-size: 2rem;
+        margin-bottom: 30px;
+    }
+    
+    .tech-card {
+        width: 130px;
+        margin: 0 10px;
+        min-height: 70px;
+        padding: 15px 12px;
+        font-size: 0.9rem;
+    }
+    
+    .tech-ticker {
+        width: calc(130px * 24);
+        animation: tech-ticker-scroll 20s linear infinite;
+    }
+    
+    @keyframes tech-ticker-scroll {
+        0% {
+            transform: translateX(0);
+        }
+        100% {
+            transform: translateX(calc(-130px * 12));
+        }
+    }
+}
+</style>
+
 <!-- Technologies I Use Section -->
 <section class="technologies-section">
     <h2>Technologies I Use</h2>
@@ -54,9 +485,9 @@
             <div class="tech-card">Python</div>
             <div class="tech-card">Django</div>
             <div class="tech-card">Flutter</div>
-            <div class="tech-card">Cisco packet tracer</div>
-            <div class="tech-card">Jira and Trello</div>
-            <div class="tech-card">Adobe suite tools</div>
+            <div class="tech-card">Cisco Packet Tracer</div>
+            <div class="tech-card">Jira & Trello</div>
+            <div class="tech-card">Adobe Suite</div>
             <div class="tech-card">MySQL</div>
             <div class="tech-card">Git</div>
             <div class="tech-card">Linux</div>
@@ -68,9 +499,9 @@
             <div class="tech-card">Python</div>
             <div class="tech-card">Django</div>
             <div class="tech-card">Flutter</div>
-            <div class="tech-card">Cisco packet tracer</div>
-            <div class="tech-card">Jira and Trello</div>
-            <div class="tech-card">Adobe suite tools</div>
+            <div class="tech-card">Cisco Packet Tracer</div>
+            <div class="tech-card">Jira & Trello</div>
+            <div class="tech-card">Adobe Suite</div>
             <div class="tech-card">MySQL</div>
             <div class="tech-card">Git</div>
             <div class="tech-card">Linux</div>
@@ -82,17 +513,186 @@
 </section>
 
 
- <!-- Projects Section -->
+<style>
+/* Projects Section Styles */
+.projects-section {
+    padding: 80px 5%;
+    background: linear-gradient(135deg, #f5f7fa 0%, #e4e8f0 100%);
+    position: relative;
+    overflow: hidden;
+}
+
+.projects-section h2 {
+    text-align: center;
+    font-size: 2.8rem;
+    margin-bottom: 60px;
+    color: #2c3e50;
+    position: relative;
+    display: inline-block;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.projects-section h2::after {
+    content: '';
+    position: absolute;
+    bottom: -15px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80px;
+    height: 4px;
+    background: linear-gradient(to right, #3498db, #2ecc71);
+    border-radius: 2px;
+}
+
+.projects-ticker-wrapper {
+    margin: 40px 0;
+    overflow: hidden;
+    position: relative;
+    padding: 20px 0;
+}
+
+.projects-ticker {
+    display: flex;
+    width: calc(300px * 18); /* Adjusted for all 9 projects (6 originals + 3 from second row) */
+    animation: ticker-scroll 50s linear infinite;
+}
+
+.project-card {
+    width: 300px;
+    margin: 0 20px;
+    background: whitesmoke;
+    border-radius: 12px;
+    padding: 25px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 180px;
+}
+
+.project-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
+}
+
+.project-card h3 {
+    font-size: 1.3rem;
+    margin-bottom: 12px;
+    color: #2c3e50;
+}
+
+.project-card p {
+    color: #555;
+    margin-bottom: 20px;
+    line-height: 1.4;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.project-card a {
+    display: inline-block;
+    padding: 10px 20px;
+    background: linear-gradient(to right, #3498db, #2ecc71);
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    text-align: center;
+    margin-top: auto;
+}
+
+.project-card a:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(52, 152, 219, 0.4);
+}
+
+/* Ticker animation */
+@keyframes ticker-scroll {
+    0% {
+        transform: translateX(0);
+    }
+    100% {
+        transform: translateX(calc(-300px * 9)); /* Move by the width of all 9 projects */
+    }
+}
+
+/* Pause animation on hover */
+.projects-ticker-wrapper:hover .projects-ticker {
+    animation-play-state: paused;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .projects-section {
+        padding: 60px 20px;
+    }
+    
+    .projects-section h2 {
+        font-size: 2.2rem;
+    }
+    
+    .project-card {
+        width: 250px;
+        margin: 0 15px;
+        min-height: 160px;
+    }
+    
+    .projects-ticker {
+        width: calc(250px * 18);
+        animation: ticker-scroll 40s linear infinite;
+    }
+    
+    @keyframes ticker-scroll {
+        0% {
+            transform: translateX(0);
+        }
+        100% {
+            transform: translateX(calc(-250px * 9));
+        }
+    }
+}
+
+/* Decorative elements */
+.projects-section::before {
+    content: '';
+    position: absolute;
+    top: -100px;
+    right: -100px;
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    background: linear-gradient(45deg, rgba(52, 152, 219, 0.1), rgba(46, 204, 113, 0.1));
+    z-index: 0;
+}
+
+.projects-section::after {
+    content: '';
+    position: absolute;
+    bottom: -80px;
+    left: -80px;
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    background: linear-gradient(45deg, rgba(46, 204, 113, 0.1), rgba(52, 152, 219, 0.1));
+    z-index: 0;
+}
+</style>
+
+<!-- Projects Section -->
 <section class="projects-section">
     <h2>My Projects</h2>
 
-    <!-- First Row -->
+    <!-- Combined Row -->
     <div class="projects-ticker-wrapper">
         <div class="projects-ticker">
             <div class="project-card">
-                <h3>Inventory System</h3>
-                <p>Django web app for stock, sales, and reports.</p>
-                <a href="https://inventory2.ufanisiafrica.online" target="_blank">Visit</a>
+                <h3>TWCC Systems</h3>
+                <p>Tanzania women Chamber of Commerce </p>
+                <a href="https://twcc-tz.org" target="_blank">Visit</a>
             </div>
             <div class="project-card">
                 <h3>Tourism Booking App</h3>
@@ -102,59 +702,53 @@
             <div class="project-card">
                 <h3>ERP Customization</h3>
                 <p>Customized ERP for microfinance operations.</p>
-                <a href="https://penefinancialservices.info/" target="_blank">Visit</a>
+                <a href="https://lutomicrofinance.info/" target="_blank">Visit</a>
             </div>
-            <!-- Duplicate for seamless loop -->
-            <div class="project-card">
-                <h3>Inventory System</h3>
-                <p>Django web app for stock, sales, and reports.</p>
-                <a href="https://inventory2.ufanisiafrica.online" target="_blank">Visit</a>
-            </div>
-            <div class="project-card">
-                <h3>Tourism Booking App</h3>
-                <p>Flutter mobile app for booking travel packages.</p>
-                <a href="https://zanzilubesitransport.com/" target="_blank">Visit</a>
-            </div>
-            <div class="project-card">
-                <h3>ERP Customization</h3>
-                <p>Customized ERP for microfinance operations.</p>
-                <a href="https://penefinancialservices.info/" target="_blank">Visit</a>
-            </div>
-        </div>
-    </div>
 
-    <!-- Second Row -->
-    <div class="projects-ticker-wrapper second-row">
-        <div class="projects-ticker">
+            <div class="project-card">
+                <h3>Climacare System</h3>
+                <p>ClimaCare Website</p>
+                <a href="https://climacare-tz.org" target="_blank">Visit</a>
+            </div>
+
             <div class="project-card">
                 <h3>EmpowerCare Foundation</h3>
                 <p>Community health & donation tracking platform.</p>
                 <a href="https://empowercarefoundation.org" target="_blank">Visit</a>
             </div>
+           
             <div class="project-card">
-                <h3>Dirm Attorney App</h3>
-                <p>Attorneys activities</p>
-                <a href="https://www.dirmgroup.co.tz/" target="_blank">Visit</a>
+                <h3>Recruitment System</h3>
+                <p>Job-seeker and employer matching platform.</p>
+                <a href="https://www.epicbr.tz/" target="_blank">Visit</a>
             </div>
-            <div class="project-card">
-                <h3>Recruitment system</h3>
-                <p>Job-seeker ,employer etc</p>
-                <a href="http://50.62.182.160/" target="_blank">Visit</a>
-            </div>
+
             <!-- Duplicate for seamless loop -->
+            
+            <div class="project-card">
+                <h3>TWCC System</h3>
+                <p>Tanzania women Chamber of Commerce </p>
+                <a href="https://twcc-tz.org" target="_blank">Visit</a>
+            </div>
+            <div class="project-card">
+                <h3>Tourism Booking App</h3>
+                <p>Flutter mobile app for booking travel packages.</p>
+                <a href="https://zanzilubesitransport.com/" target="_blank">Visit</a>
+            </div>
+             <div class="project-card">
+                <h3>ERP Customization</h3>
+                <p>Customized ERP for microfinance operations.</p>
+                <a href="https://lutomicrofinance.info/" target="_blank">Visit</a>
+            </div>
             <div class="project-card">
                 <h3>EmpowerCare Foundation</h3>
                 <p>Community health & donation tracking platform.</p>
                 <a href="https://empowercarefoundation.org" target="_blank">Visit</a>
             </div>
+            
             <div class="project-card">
-                <h3>Dirm Attorney App</h3>
-                <p>Attorneys activities</p>
-                <a href="https://www.dirmgroup.co.tz/" target="_blank">Visit</a>
-            </div>
-            <div class="project-card">
-                <h3>Recruitment system</h3>
-                <p>Job-seeker ,employer etc</p>
+                <h3>Recruitment System</h3>
+                <p>Job-seeker and employer matching platform.</p>
                 <a href="http://50.62.182.160/" target="_blank">Visit</a>
             </div>
         </div>
@@ -169,67 +763,421 @@
             <h2>Contact For Any Inquiries</h2>
             <p>Ready to serve you? Contact us today for exclusive detail for growing your business or organization</p>
 
-            <div class="contact-grid">
-                <!-- Contact Info -->
-                <div class="contact-info">
-                    <h3>Get In Touch</h3>
-                    <p><strong>Find me at:</strong><br> Mbezi-Beach, Dar es Salaam-Tanzania</p>
-                    <p><strong>Mobile:</strong><br> <a href="tel:+255 785 315 042">+255 785 315 042</a></p>
-                    <p><strong>Email:</strong><br> <a href="mailto:katagasamson@gmail.com">katagasamson@gmail.com</a></p>
-                    <!-- Social Icons -->
-<p class="social-icons">
-    <a href="https://wa.me/255766739252" target="_blank">
-        <img src="{% static 'portfolio/images/whatsup.png' %}" alt="WhatsApp">
-    </a>
-    <a href="https://instagram.com/samsonkataga" target="_blank">
-        <img src="{% static 'portfolio/images/instagram.png' %}" alt="Instagram">
-    </a>
-    <a href="https://github.com/samsonkataga" target="_blank">
-        <img src="{% static 'portfolio/images/github.png' %}" alt="GitHub">
-    </a>
-    <a href="https://linkedin.com/in/samsonkataga" target="_blank">
-        <img src="{% static 'portfolio/images/linkedin.png' %}" alt="LinkedIn">
-    </a>
-    <a href="https://twitter.com/samsonkataga" target="_blank">
-        <img src="{% static 'portfolio/images/twitter.png' %}" alt="Twitter">
-    </a>
-</p>
+            <style>
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 40px;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 60px 20px;
+    background: linear-gradient(135deg, #f5f7fa 0%, #e4e8f0 100%);
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
 
-                </div>
+.contact-info {
+    text-align: center;
+    padding: 30px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+}
 
-                <!-- Contact Form -->
-                <div class="contact-form">
-                    {% if submitted %}
-    <p id="successMessage" class="success-message">Thanks! Your message has been sent.</p>
-{% endif %}
+.contact-info h3 {
+    font-size: 1.8rem;
+    margin-bottom: 25px;
+    color: #2c3e50;
+    position: relative;
+    padding-bottom: 15px;
+}
 
+.contact-info h3::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 50px;
+    height: 3px;
+    background: linear-gradient(to right, #3498db, #2ecc71);
+    border-radius: 2px;
+}
 
-                    <form method="post" novalidate>
-                        {% csrf_token %}
+.contact-info p {
+    margin-bottom: 20px;
+    color: #555;
+    line-height: 1.6;
+}
 
-                        <label for="{{ form.name.id_for_label }}">Name</label>
-                        {{ form.name }}
+.contact-info strong {
+    color: #2c3e50;
+}
 
-                        <label for="{{ form.email.id_for_label }}">Email</label>
-                        {{ form.email }}
+.contact-info a {
+    color: #3498db;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
 
-                        <label for="{{ form.subject.id_for_label }}">Subject</label>
-                        {{ form.subject }}
+.contact-info a:hover {
+    color: #2ecc71;
+    text-decoration: underline;
+}
 
-                        <label for="{{ form.message.id_for_label }}">Message</label>
-                        {{ form.message }}
+.social-icons {
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
 
-                        <button type="submit">SEND</button>
-                    </form>
-                </div>
+.social-icons a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #3498db, #2ecc71);
+    color: white;
+    font-size: 22px;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 10px rgba(52, 152, 219, 0.3);
+    text-decoration: none;
+}
 
-                <!-- Google Map -->
-                <div class="contact-map">
-                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3962.425725092859!2d39.20492647499465!3d-6.717790393278079!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x185c51c5de00287d%3A0x6ed63faeac7291e1!2sMbezi%20Garden%20Hotel!5e0!3m2!1sen!2stz!4v1748069846880!5m2!1sen!2stz" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-                </div>
-            </div>
-        </section>
+.social-icons a:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 15px rgba(52, 152, 219, 0.4);
+}
+
+.social-icons a:nth-child(1):hover { background: linear-gradient(135deg, #25D366, #128C7E); }
+.social-icons a:nth-child(2):hover { background: linear-gradient(135deg, #E1306C, #833AB4); }
+.social-icons a:nth-child(3):hover { background: linear-gradient(135deg, #333, #6cc644); }
+.social-icons a:nth-child(4):hover { background: linear-gradient(135deg, #0077B5, #00A0DC); }
+.social-icons a:nth-child(5):hover { background: linear-gradient(135deg, #1DA1F2, #14171A); }
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .contact-grid {
+        padding: 40px 15px;
+    }
+    
+    .contact-info {
+        padding: 25px 20px;
+    }
+    
+    .contact-info h3 {
+        font-size: 1.6rem;
+    }
+    
+    .social-icons {
+        gap: 15px;
+    }
+    
+    .social-icons a {
+        width: 45px;
+        height: 45px;
+        font-size: 20px;
+    }
+}
+</style>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+<style>
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr 1fr;
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 60px 20px;
+    background: linear-gradient(135deg, #f5f7fa 0%, #e4e8f0 100%);
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.contact-info {
+    padding: 30px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+}
+
+.contact-info h3 {
+    font-size: 1.8rem;
+    margin-bottom: 25px;
+    color: #2c3e50;
+    position: relative;
+    padding-bottom: 15px;
+}
+
+.contact-info h3::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 50px;
+    height: 3px;
+    background: linear-gradient(to right, #3498db, #2ecc71);
+    border-radius: 2px;
+}
+
+.contact-info p {
+    margin-bottom: 20px;
+    color: #555;
+    line-height: 1.6;
+}
+
+.contact-info strong {
+    color: #2c3e50;
+}
+
+.contact-info a {
+    color: #3498db;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.contact-info a:hover {
+    color: #2ecc71;
+    text-decoration: underline;
+}
+
+.social-icons {
+    margin-top: 30px;
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.social-icons a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #3498db, #2ecc71);
+    color: white;
+    font-size: 20px;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 10px rgba(52, 152, 219, 0.3);
+    text-decoration: none;
+}
+
+.social-icons a:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 15px rgba(52, 152, 219, 0.4);
+}
+
+.social-icons a:nth-child(1):hover { background: linear-gradient(135deg, #25D366, #128C7E); }
+.social-icons a:nth-child(2):hover { background: linear-gradient(135deg, #E1306C, #833AB4); }
+.social-icons a:nth-child(3):hover { background: linear-gradient(135deg, #333, #6cc644); }
+.social-icons a:nth-child(4):hover { background: linear-gradient(135deg, #0077B5, #00A0DC); }
+.social-icons a:nth-child(5):hover { background: linear-gradient(135deg, #1DA1F2, #14171A); }
+
+.contact-form {
+    padding: 30px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+}
+
+.contact-form h3 {
+    font-size: 1.8rem;
+    margin-bottom: 25px;
+    color: #2c3e50;
+    position: relative;
+    padding-bottom: 15px;
+}
+
+.contact-form h3::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 50px;
+    height: 3px;
+    background: linear-gradient(to right, #3498db, #2ecc71);
+    border-radius: 2px;
+}
+
+.contact-form form {
+    display: flex;
+    flex-direction: column;
+}
+
+.contact-form label {
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #2c3e50;
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: 12px 15px;
+    margin-bottom: 20px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 16px;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    outline: none;
+    border-color: #3498db;
+    box-shadow: 0 0 0 3px rgba(52, 152, 219, 0.2);
+}
+
+.contact-form button {
+    padding: 14px 20px;
+    background: linear-gradient(to right, #3498db, #2ecc71);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(52, 152, 219, 0.3);
+}
+
+.contact-form button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(52, 152, 219, 0.4);
+}
+
+.success-message {
+    padding: 15px;
+    background: #d4edda;
+    color: #155724;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    text-align: center;
+    border: 1px solid #c3e6cb;
+}
+
+.contact-map {
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    height: 100%;
+}
+
+.contact-map iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+    display: block;
+}
+
+/* Responsive design */
+@media (max-width: 992px) {
+    .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+        max-width: 600px;
+    }
+    
+    .contact-map {
+        height: 400px;
+    }
+}
+
+@media (max-width: 768px) {
+    .contact-grid {
+        padding: 40px 15px;
+    }
+    
+    .contact-info,
+    .contact-form {
+        padding: 25px 20px;
+    }
+    
+    .contact-info h3,
+    .contact-form h3 {
+        font-size: 1.6rem;
+    }
+    
+    .social-icons {
+        gap: 12px;
+        justify-content: center;
+    }
+    
+    .social-icons a {
+        width: 42px;
+        height: 42px;
+        font-size: 18px;
+    }
+}
+</style>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+<div class="contact-grid">
+    <!-- Contact Info -->
+    <div class="contact-info">
+        <h3>Get In Touch</h3>
+        <p><strong>Find me at:</strong><br> Mbezi-Beach, Dar es Salaam-Tanzania</p>
+        <p><strong>Mobile:</strong><br> <a href="tel:+255785315042">+255 785 315 042</a></p>
+        <p><strong>Email:</strong><br> <a href="mailto:katagasamson@gmail.com">katagasamson@gmail.com</a></p>
+        
+        <!-- Social Icons with Font Awesome -->
+        <div class="social-icons">
+            <a href="https://wa.me/255766739252" target="_blank" title="WhatsApp">
+                <i class="fab fa-whatsapp"></i>
+            </a>
+            <a href="https://www.instagram.com/icon_grahics/" target="_blank" title="Instagram">
+                <i class="fab fa-instagram"></i>
+            </a>
+            <a href="https://github.com/samsonkataga" target="_blank" title="GitHub">
+                <i class="fab fa-github"></i>
+            </a>
+            <a href="https://linkedin.com/in/samsonkataga" target="_blank" title="LinkedIn">
+                <i class="fab fa-linkedin-in"></i>
+            </a>
+            <a href="https://twitter.com/samsonkataga" target="_blank" title="Twitter">
+                <i class="fab fa-twitter"></i>
+            </a>
+        </div>
     </div>
+
+    <!-- Contact Form -->
+    <div class="contact-form">
+        <h3>Send a Message</h3>
+        {% if submitted %}
+            <p id="successMessage" class="success-message">Thanks! Your message has been sent.</p>
+        {% endif %}
+
+        <form method="post" novalidate>
+            {% csrf_token %}
+
+            <label for="{{ form.name.id_for_label }}">Name</label>
+            {{ form.name }}
+
+            <label for="{{ form.email.id_for_label }}">Email</label>
+            {{ form.email }}
+
+            <label for="{{ form.subject.id_for_label }}">Subject</label>
+            {{ form.subject }}
+
+            <label for="{{ form.message.id_for_label }}">Message</label>
+            {{ form.message }}
+
+            <button type="submit">SEND</button>
+        </form>
+    </div>
+
+    <!-- Google Map -->
+    <div class="contact-map">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3962.425725092859!2d39.20492647499465!3d-6.717790393278079!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x185c51c5de00287d%3A0x6ed63faeac7291e1!2sMbezi%20Garden%20Hotel!5e0!3m2!1sen!2stz!4v1748069846880!5m2!1sen!2stz" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+</div>
 
     <footer>
         <p>&copy; {{ now|date:"Y" }} Samson Kataga. All rights reserved.</p>
